@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review pulse for Groww (student project)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Review pulse and fee explainer</h1>
+  <p>Turns Groww app Play Store reviews into a weekly product note and a support reply about one confusing fee. Nothing is logged or drafted until you approve.</p>
+  <p class="note">Student project for a product management course. Not affiliated with or endorsed by Groww.</p>
+</header>
+
+<main>
+<section>
+  <h2>1. Reviews</h2>
+  <div class="row">
+    <button id="useSample">Use the 469 sample reviews</button>
+    <label class="file">Upload a CSV <input type="file" id="file" accept=".csv"></label>
+    <a href="data/reviews.csv" download>Download sample CSV</a>
+  </div>
+  <p class="muted">CSV columns: date, review, and optionally detail_label. Uploaded files stay in your browser. Only the last 12 weeks are used.</p>
+  <p id="status" role="status"></p>
+</section>
+
+<div id="results" hidden>
+<section>
+  <h2>2. Themes</h2>
+  <table id="themes"><thead><tr><th>Theme</th><th>Reviews</th><th></th></tr></thead><tbody></tbody></table>
+  <p class="muted" id="rest"></p>
+  <h3>Three user quotes</h3>
+  <div id="quotes"></div>
+  <h3>Fee confusion found</h3>
+  <p id="fee" class="callout"></p>
+</section>
+
+<section>
+  <h2>3. Weekly product pulse <span class="muted" id="words"></span></h2>
+  <textarea id="pulse" rows="22" aria-label="Weekly product pulse"></textarea>
+  <h2>4. Fee explainer</h2>
+  <div id="explainer"></div>
+</section>
+
+<section class="gate">
+  <h2>5. Your approval</h2>
+  <p>Read the pulse and explainer above. The two actions below stay locked until you approve. Editing the pulse locks them again.</p>
+  <div class="row">
+    <button id="approve">Approve both</button>
+    <span id="approval">Not approved</span>
+  </div>
+  <div class="row">
+    <button id="append" disabled>Append to notes log</button>
+    <button id="gmail" disabled>Create Gmail draft</button>
+    <button id="mailto" disabled>Open draft in mail app</button>
+  </div>
+  <p class="muted">The Gmail button opens a filled compose window in your own account with no recipient. Nothing is sent.</p>
+</section>
+
+<section>
+  <h2>Notes log <span class="muted">(saved in this browser)</span></h2>
+  <div class="row">
+    <button id="download" class="secondary">Download log</button>
+    <button id="clear" class="secondary">Clear log</button>
+  </div>
+  <pre id="log"></pre>
+  <h2>Email draft preview</h2>
+  <pre id="email"></pre>
+</section>
+</div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

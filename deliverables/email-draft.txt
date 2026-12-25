@@ -1,0 +1,51 @@
+Subject: Weekly Product Pulse + Customer Clarification - DP charge
+
+Hi,
+
+Weekly product pulse
+
+Groww weekly product pulse
+Play Store reviews, 28 Sep to 20 Dec 2026 (469 reviews)
+
+Themes
+1. Feature requests and design: 103
+2. App speed and orders: 85
+3. Money, KYC and account: 83
+4. Charges and fees: 37
+5. Customer support: 25
+
+The other 136 are praise or broad comments.
+
+Top 3
+- Feature requests: chart tools, stop-loss controls, family and portfolio views.
+- App speed and orders: lag, crashes, stop-loss and target orders misfiring.
+- Money, KYC and account: late withdrawals and deposits, stuck KYC, wrong holdings.
+
+Quotes
+- "App hangs during trade execution, SL/Target orders don't trigger even after price hits." (a Groww user)
+- "I requested a withdrawal 3 weeks ago, and while the app status says "Transaction Successful," the funds were never credited to my bank account." (a Groww user)
+- "Whenever I sell stocks, the per-order charges and other deductions are not clearly displayed." (a Groww user)
+
+Key observation
+The most painful problems hit when money is moving: placing an order, exiting a trade or withdrawing.
+
+Action ideas
+1. Track order and stop-loss failures during market hours and publish a status banner when they spike.
+2. Show a withdrawal and deposit tracker with stage, expected date and next step.
+3. Show brokerage, DP charges and taxes on the order screen before confirming.
+
+Fee explanation (support snippet)
+
+What you pay when you sell shares on Groww (delivery)
+- Brokerage: ₹20 or 0.1% per executed order, whichever is lower, with a minimum of ₹5 (very small trades are capped at 2.5% of value).
+- DP charge (Groww): ₹16.5 per sell transaction. It is ₹0 if the sell value is under ₹100.
+- DP charge (depository): ₹3.5, or ₹3.25 for female account holders, on sell transactions.
+- Taxes and exchange charges: STT, exchange and SEBI charges apply, and 18% GST is added where applicable.
+- Intraday is different: there is no DP charge.
+- Check your trade: your broker must send a contract note within 24 hours of the trade. Check your charges there.
+
+Sources
+- https://groww.in/pricing
+- https://www.sebi.gov.in/sebi_data/faqfiles/sep-2024/1727418208774.pdf
+
+Last checked: 24 Dec 2026
