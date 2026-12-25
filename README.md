@@ -5,7 +5,7 @@ Student project for a product management course. Not affiliated with or endorsed
 **What it does:** turns Play Store reviews into a weekly product pulse and a fee explainer, then logs the result and drafts an email only after you approve.
 
 ## How to run
-- Online: open the live app link. The 469 sample reviews load on their own.
+- Online: https://avinash98943-cpu.github.io/groww-review-pulse/ (the 469 sample reviews load on their own).
 - On your computer: run `python3 -m http.server` in this folder, then open http://localhost:8000
 - To try other data: upload a CSV with `date` and `review` columns (`detail_label` is optional).
 
